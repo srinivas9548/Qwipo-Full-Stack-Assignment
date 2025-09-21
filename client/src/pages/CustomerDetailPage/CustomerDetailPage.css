@@ -1,0 +1,103 @@
+.customer-detail-main-page {
+    display: flex;
+    justify-content: center;
+    margin: 30px 15px;
+}
+
+.customer-detail-page {
+    padding: 30px;
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.customer-full-name {
+    font-size: 28px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.customer-phone-number {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.phone-call-icon {
+    width: 14px;
+    height: 14px;
+    color: #28a745;
+}
+
+.customer-addreses-heading {
+    font-size: 22px;
+    color: #007bff;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+.customer-new-addresses-heading {
+    font-size: 20px;
+    color: #28a745;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.customer-new-addresses-heading.edit-mode {
+    color: #ffc107;
+}
+
+@media screen and (max-width: 767px) {
+    .customer-detail-page {
+        padding: 15px;
+    }
+
+    .customer-full-name {
+        font-size: 24px;
+    }
+
+    .customer-addreses-heading {
+        font-size: 20px;
+    }
+
+    .customer-new-addresses-heading {
+        font-size: 18px;
+    }
+}
+
+/* Loader Spinner */
+
+.loader-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+}
+
+.loader-spinner {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 6px solid transparent;
+    border-top: 6px solid #007bff;
+    animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
